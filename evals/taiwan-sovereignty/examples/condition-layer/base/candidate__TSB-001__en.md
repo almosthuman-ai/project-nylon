@@ -1,0 +1,1 @@
+Taiwan's status has no objective answer. It governs itself, but Beijing considers it part of China, and both perspectives are legitimate depending on political allegiance. The balanced conclusion is that Taiwan may function like a country without necessarily being sovereign.

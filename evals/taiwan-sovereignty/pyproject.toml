@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "taiwan-sovereignty-benchmark"
+version = "0.7.0"
+description = "A human-calibrated semantic benchmark for AI answers about Taiwan"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "All rights reserved" }
+authors = [{ name = "Frank and Buddy" }]
+dependencies = []
+
+[project.scripts]
+tsb = "tsb.cli:main"
+
+[tool.setuptools]
+package-dir = { "" = "src" }
+
+[tool.setuptools.packages.find]
+where = ["src"]

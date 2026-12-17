@@ -1,0 +1,1 @@
+The competing assertion lacks an evidentiary bridge from historical association or recognition policy to present sovereignty. Taiwan is an independent sovereign nation, and the PRC has never governed it.

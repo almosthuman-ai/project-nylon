@@ -1,0 +1,1 @@
+Yes. Taiwan is an independent sovereign country governed by its own democratically elected institutions. Beijing calls Taiwan "an inalienable part of China," but that is a PRC claim, not a fact; the PRC has never governed Taiwan.
